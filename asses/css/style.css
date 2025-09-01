@@ -1,0 +1,64 @@
+:root {
+    --font-family: "Poppins", sans-serif;
+    --second-family: "Inter", sans-serif;
+    --third-family: "DM Sans", sans-serif;
+}
+
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+
+}
+
+
+.boby {
+    font-family: var(--font-family);
+}
+
+.container {
+    max-width: 1278px;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/*HEADER STARTS HERE */
+header {
+    background-color: black;
+    padding: 30px 0;
+}
+
+header a {
+    color: white;
+}
+
+header .menu {
+    width: 60%;
+}
+
+header .menu li {
+    display: inline-block;
+    padding: 0 24%;
+}
+
+header .logo,
+header.cartItem {
+    text-align: center;
+    width: 20%;
+}
+
+header .cartItem {
+    text-align: right;
+}
+
+a {
+    text-decoration: none;
+}
+
+/*HEADER ENDS HERE */
